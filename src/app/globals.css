@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+/* Brand colors: soft, cozy coffee tones. Change these to re-skin the site. */
+@theme {
+  --color-cream: #f8f1e7;
+  --color-foam: #fffaf3;
+  --color-latte: #ecdcc6;
+  --color-caramel: #c27c45;
+  --color-caramel-dark: #a2632f;
+  --color-mocha: #6b4a35;
+  --color-espresso: #2b1d16;
+  --color-muted: #7a6656;
+  --color-line: #e6d8c5;
+  --color-star: #e0a12b;
+
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-sans: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+}
+
+@utility container-page {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 72rem;
+  padding-inline: 1.25rem;
+  @media (width >= 40rem) {
+    padding-inline: 2rem;
+  }
+}
+
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  padding: 0.8rem 1.6rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: all 200ms;
+}
+
+@utility btn-primary {
+  @apply btn bg-espresso text-foam hover:bg-mocha;
+}
+
+@utility btn-soft {
+  @apply btn bg-foam text-espresso ring-1 ring-line hover:ring-caramel;
+}
+
+@utility eyebrow {
+  @apply font-serif text-base text-caramel italic;
+}
+
+@utility field {
+  @apply w-full rounded-2xl border border-line bg-foam px-4 py-3 text-sm outline-none transition focus:border-caramel focus:ring-4 focus:ring-caramel/15;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream font-sans text-espresso antialiased;
+}
+
+h1,
+h2,
+h3 {
+  @apply font-serif;
+  font-optical-sizing: auto;
+}
+
+/* Gentle rising steam above the coffee cup icon. */
+@keyframes steam {
+  0% { transform: translateY(4px) scaleY(0.9); opacity: 0; }
+  40% { opacity: 0.7; }
+  100% { transform: translateY(-10px) scaleY(1.1); opacity: 0; }
+}
+
+.steam path {
+  animation: steam 2.8s ease-in-out infinite;
+}
+.steam path:nth-child(2) { animation-delay: 0.6s; }
+.steam path:nth-child(3) { animation-delay: 1.2s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .steam path { animation: none; }
+  html { scroll-behavior: auto; }
+}
