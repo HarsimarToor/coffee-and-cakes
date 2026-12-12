@@ -135,7 +135,7 @@ export const site = {
         { name: "Truffle Fries", description: "Crispy fries tossed in truffle oil and parmesan.", price: 180 },
       ],
     },
-  ] satisfies MenuCategory[],
+    ] as MenuCategory[],
 
   // On a real client's site, use ONLY genuine reviews copied from their
   // Google/Facebook pages. These are placeholders for the demo.
