@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   images: {
     // Lets you use Unsplash/Pexels image URLs directly while prototyping.
+    unoptimized: true,
     // For the final demo, download the photos into /public/images instead.
     remotePatterns: [
       { protocol: "https", hostname: "images.unsplash.com" },
