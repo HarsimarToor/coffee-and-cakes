@@ -1,6 +1,6 @@
 # Coffee and Cakes: cafe demo website
 
-A demo site for a fictional cafe in Davao City, built by Simmerly as a portfolio piece.
+A demo site for a fictional cafe in Davao City, built by Simmerly Web as a portfolio piece.
 
 **Stack:** Next.js 15 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · react-icons
 
