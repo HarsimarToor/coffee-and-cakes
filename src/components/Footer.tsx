@@ -2,7 +2,7 @@ import Link from "next/link";
 import { FaFacebook, FaInstagram, FaFacebookMessenger, FaLocationDot, FaPhone, FaClock } from "react-icons/fa6";
 import { photoCredits, unsplashHome, unsplashProfile } from "@/config/photos";
 import { nav, site } from "@/config/site";
-import { CupLogo } from "./Sections";
+import { AgencyCredit, CupLogo } from "./Sections";
 
 export default function Footer() {
   return (
@@ -49,7 +49,11 @@ export default function Footer() {
       <div className="border-t border-foam/10">
         <div className="container-page flex flex-col gap-2 py-5 text-xs text-foam/45 sm:flex-row sm:justify-between">
           <p>© {new Date().getFullYear()} {site.name}. Brewed in Davao City.</p>
-          {site.isDemo && <p>Demo website by Simmerly. Fictional cafe for portfolio purposes.</p>}
+          {site.isDemo && (
+            <p className="flex flex-wrap items-center gap-1.5">
+              Demo website by <AgencyCredit tone="light" className="h-3.5" /> · Fictional cafe for portfolio purposes.
+            </p>
+          )}
         </div>
       </div>
       <div className="border-t border-foam/10">
