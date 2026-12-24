@@ -32,7 +32,7 @@ export const site = {
   tagline: "Slow mornings, good coffee and cakes baked fresh every day in Davao City.",
   isDemo: true, // shows the demo ribbon and "Sample reviews" labels
   // Agency credit in the demo ribbon and footer. Set url once the Simmerly Web site is live.
-  agency: { name: "Simmerly Web", url: "" },
+  agency: { name: "Simmerly Web", url: "https://simmerlyweb.vercel.app" },
 
   contact: {
     phone: "0917 234 5678",
